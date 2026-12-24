@@ -74,7 +74,6 @@ Client, employer and independent projects I've helped build, develop or maintain
 | **Hajrix / Mehar HRMS** | Attendance, payroll and HR management | [Web app](https://hrms.meharadvisory.com) · [Android app](https://play.google.com/store/apps/details?id=com.mehar.hrms.mehar_hrms) |
 | **Finonest** | Financial services website | [Website](https://finonest.com) |
 | **Finonest Loan Portal** | Loan management | [Portal](https://app.finonest.com) |
-| **Finonest Dashboard** | Business operations | [Dashboard](https://dashboard.finonest.com) |
 | **Fino Cards** | Credit card and lending services | [Website](https://cards.finonest.com) |
 | **India Artisan Mart** | Multi-vendor artisan marketplace | [Website](https://indiaartisanmart.com) |
 | **StandaloneCoders** | Software development and cloud infrastructure | [Website](https://standalonecoders.com) |
