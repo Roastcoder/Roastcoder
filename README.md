@@ -63,6 +63,26 @@ A car-loan platform for a lending business, from the first application to the pa
 | 📝 **Loan pipeline**<br/><sub>Applications, documents and approvals in one flow</sub> | 🧑‍💼 **A desk for every role**<br/><sub>Sales, RBM, insurance, accounts, PDD and admins each see their own work</sub> | 💸 **Payments & vouchers**<br/><sub>Approvals, vouchers, UTR and proof of payment, tracked end to end</sub> |
 | 💬 **WhatsApp bot**<br/><sub>Each person gets a menu for their role and a "waiting for me" queue</sub> | 📊 **Live summaries**<br/><sub>Dashboards and per-role counts on web and WhatsApp</sub> | 🔒 **Role-based access**<br/><sub>Sensitive data only for the roles that need it</sub> |
 
+## 🌐 Selected project portfolio
+
+Client, employer and independent projects I've helped build, develop or maintain.
+
+| Project | Focus | Link |
+|:--|:--|:--|
+| **Mehar Advisory** | Vehicle finance website | [Website](https://meharadvisory.com) |
+| **Lonvia / Mehar Finance** | Loan and DSA management | [Portal](https://app.meharadvisory.com) |
+| **Hajrix / Mehar HRMS** | Attendance, payroll and HR management | [Web app](https://hrms.meharadvisory.com) · [Android app](https://play.google.com/store/apps/details?id=com.mehar.hrms.mehar_hrms) |
+| **Finonest** | Financial services website | [Website](https://finonest.com) |
+| **Finonest Loan Portal** | Loan management | [Portal](https://app.finonest.com) |
+| **Finonest Dashboard** | Business operations | [Dashboard](https://dashboard.finonest.com) |
+| **Fino Cards** | Credit card and lending services | [Website](https://cards.finonest.com) |
+| **India Artisan Mart** | Multi-vendor artisan marketplace | [Website](https://indiaartisanmart.com) |
+| **StandaloneCoders** | Software development and cloud infrastructure | [Website](https://standalonecoders.com) |
+| **Chauhaan Computers** | Computers and IT services website | [Website](https://chauhancomputers.co.in) |
+| **BSN Dairy** | Dairy products website preview | [Demo](https://bsn.187.77.187.120.sslip.io) |
+
+<sub>Some portals require authorized sign-in. Demo availability may vary.</sub>
+
 ## 🧰 Toolbox
 
 <p>
