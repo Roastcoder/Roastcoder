@@ -80,6 +80,7 @@ Client, employer and independent projects I've helped build, develop or maintain
 | **StandaloneCoders** | Software development and cloud infrastructure | [Website](https://standalonecoders.com) |
 | **Chauhaan Computers** | Computers and IT services website | [Website](https://chauhancomputers.co.in) |
 | **BSN Dairy** | Dairy products website preview | [Demo](https://bsn.187.77.187.120.sslip.io) |
+| **Resonant Equipment** | Website in development | [Coming soon](https://www.resonantequipment.com/) · [Demo](https://resonant.187.77.187.120.sslip.io) |
 
 <sub>Some portals require authorized sign-in. Demo availability may vary.</sub>
 
